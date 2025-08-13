@@ -1,0 +1,5 @@
+# Constants
+TOUCH_DIST = 30
+GAME_WIDTH = 256
+TILE_WIDTH = GAME_WIDTH // 4
+TI
